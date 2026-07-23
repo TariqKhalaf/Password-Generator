@@ -1,0 +1,93 @@
+body{
+    background-color:#0e419e ;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.password-container{
+    background-color: rgba(255, 192, 203, 0.743);
+    width: 600px;
+    padding: 10px;
+    border-radius: 12px;
+    margin: 10px;
+    box-shadow: 0 5px 5px hsl(0, 0%, 30%);
+}
+
+.input-container{
+    border: solid 2px black;
+    border-radius: 12px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 25px;
+}
+label{
+    font-size: 20px;
+}
+#passLength{
+    width: 95%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: solid 2px black;
+    border-radius: 12px;
+    outline: none;
+    background-color: transparent;
+    font-size: 20px;
+}
+
+#input{
+    background-color: transparent;
+    border: none;
+    outline: none;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+#input::placeholder{
+    letter-spacing: 0;
+}
+i{
+    cursor: pointer;
+    opacity: 0;
+}
+#btn{
+    font-size: 25px;
+    margin: 10px;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: .1s;
+}
+#btn:hover{
+    background-color: green;
+}
+#btn:active{
+   transform: scale(0.9);
+}
+
+.alert-container{
+    width: 300px;
+    background-color: rgba(139, 242, 139, 0.649);
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 5px hsl(0, 0%, 30%);
+    transition: .8s;
+}
+.active.alert-container {
+    right: -340px;
+}
