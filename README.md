@@ -27,11 +27,11 @@ A password generator that creates secure and customizable passwords.
 
 ## 📸 Preview
 
-_Add a screenshot here._
+![Sreenshot](Screenshot.png)
 
 ## 🚀 Live Demo
 
-_Add your live demo link here._
+[Password-Generator](https://tariqkhalaf.github.io/Password-Generator/)
 
 ---
 
